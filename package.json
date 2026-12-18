@@ -1,0 +1,15 @@
+{
+  "name": "focus-widget",
+  "version": "1.0.0",
+  "description": "Soft-UI deep-work focus widget for the Windows desktop",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . FocusWidget --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=^/dist"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}

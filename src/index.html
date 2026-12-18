@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <title>Focus widget</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="audio.js" defer></script>
+  <script src="widget.js" defer></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true">
+    <filter id="goo">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur"/>
+      <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/>
+    </filter>
+  </svg>
+
+  <main class="panel" id="panel">
+    <section class="card hero">
+      <header class="hero-head">
+        <div class="clock">
+          <span id="date">--/--</span>
+          <span id="time">--:--</span>
+        </div>
+        <div class="mini-btns">
+          <button class="mini" id="pin" title="Keep on top" aria-pressed="false">
+            <svg viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3 3v1H7v-1l3-3zM12 14v6"/></svg>
+          </button>
+          <button class="mini" id="hide" title="Hide to tray">
+            <svg viewBox="0 0 24 24"><path d="M7 12h10"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="inset block-bar">
+        <div>
+          <span class="label">Current block</span>
+          <div class="block"><span id="blockNo">S.01</span><span class="chip" id="blockChip">deep</span></div>
+        </div>
+        <div class="row">
+          <button class="round-sm" id="reset" title="Reset timer">
+            <svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2-5M5 4v4h4"/></svg>
+          </button>
+          <button class="round-sm" id="skip" title="Switch between focus and break">
+            <svg viewBox="0 0 24 24"><path d="M6 6l7 6-7 6zM17 6v12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-row">
+        <button class="dial" id="dial" title="Click to change length">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="dial-track" cx="60" cy="60" r="50"/>
+            <circle class="dial-arc" id="dialArc" cx="60" cy="60" r="50"/>
+            <path class="dial-ticks" d="M60 18v6M18 60h6M96 60h6"/>
+            <circle class="dial-marker" cx="60" cy="10" r="2.6"/>
+            <line class="dial-needle" id="needle" x1="60" y1="60" x2="60" y2="22"/>
+            <circle class="dial-hub" cx="60" cy="60" r="3.2"/>
+          </svg>
+          <span class="dial-text"><b id="remaining">25:00</b><span id="ofLen">of 25 min</span></span>
+        </button>
+
+        <div class="player">
+          <div class="screen">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <g filter="url(#goo)">
+                <circle class="blob" id="blobA" cx="44" cy="56" r="20"/>
+                <circle class="blob" id="blobB" cx="62" cy="44" r="15"/>
+              </g>
+            </svg>
+            <span class="live" id="live"></span>
+          </div>
+          <span class="track" id="trackName">Rainfall / 01</span>
+          <div class="transport">
+            <button id="prevTrack" title="Previous ambience">
+              <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button id="playTrack" title="Play ambience">
+              <svg viewBox="0 0 24 24" id="playIcon"><path d="M8 6l10 6-10 6z"/></svg>
+            </button>
+            <button id="nextTrack" title="Next ambience">
+              <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card action">
+      <button class="pill" id="pill"><span class="dot"></span><span id="pillText">start focus</span></button>
+      <button class="round" id="plus" title="Add 5 minutes">
+        <svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg>
+      </button>
+    </section>
+
+    <section class="grid">
+      <div class="card tall amb">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M7 17a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5 3.8 3.8 0 0 1 17.5 17z"/></svg>
+        <b id="volPct">64%</b>
+        <span class="label">ambience</span>
+        <div class="tube" id="tube" role="slider" tabindex="0" aria-label="Ambience volume"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="64">
+          <div class="fill" id="fill"></div>
+        </div>
+      </div>
+
+      <button class="card tall breathe" id="breathe" title="Start or stop a breathing round">
+        <span class="title">Breathe</span>
+        <span class="label">4 · 7 · 8 rhythm</span>
+        <span class="orb-well"><span class="orb" id="orb"></span></span>
+        <b id="breathPhase">tap to start</b>
+        <span class="label" id="breathCycle">4 cycles</span>
+      </button>
+
+      <div class="col">
+        <div class="card small dnd">
+          <span class="title">Do not disturb</span>
+          <span class="label">mutes chimes &amp; alerts</span>
+          <button class="toggle" id="dnd" role="switch" aria-checked="false" aria-label="Do not disturb">
+            <span class="knob"></span>
+          </button>
+        </div>
+        <div class="card small streak" title="Ring fills with today's focus blocks">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle class="ring-track" cx="32" cy="32" r="25"/>
+            <circle class="ring-arc" id="ringArc" cx="32" cy="32" r="25"/>
+          </svg>
+          <b id="streakNum">0</b>
+          <span class="label">day streak</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
