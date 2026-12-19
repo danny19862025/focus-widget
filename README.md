@@ -2,6 +2,8 @@
 
 A soft-UI deep-work companion that sits on your Windows desktop. One sage surface, one tangerine accent, and everything you need for a focus session in a single glance: a timer dial, background ambience, a breathing guide, a do-not-disturb switch and a daily streak.
 
+**Website and install guide:** https://danny19862025.github.io/focus-widget/
+
 <p align="center">
   <img src="docs/screenshot.png" alt="The focus widget mid-session: timer running, do-not-disturb on, breathing guide on inhale" width="340">
 </p>
