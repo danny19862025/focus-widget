@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "start": "electron .",
-    "package": "electron-packager . FocusWidget --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=^/dist"
+    "package": "electron-packager . FocusWidget --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=^/dist --ignore=^/docs --ignore=^/\\.impeccable --ignore=^/README\\.md"
   },
   "devDependencies": {
     "@electron/packager": "^20.3.1",

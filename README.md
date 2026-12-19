@@ -38,7 +38,32 @@ When a focus block ends the widget plays a soft two-note chime, logs the block, 
 
 ## Install
 
-There's no installer yet. You build the widget once from source, which gives you a standalone `FocusWidget.exe`, then copy it somewhere permanent.
+There are two ways in: download the ready-made app (quickest), or build it yourself from source.
+
+### Option A: download (recommended)
+
+1. Go to the [latest release](https://github.com/danny19862025/focus-widget/releases/latest) and download `FocusWidget-1.0.0-win-x64.zip` (about 155 MB).
+2. Unzip it into your user programs folder. From the folder you downloaded to, run:
+
+```powershell
+Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget
+```
+
+   Or unzip it with File Explorer and move the `FocusWidget-win32-x64` folder anywhere you like.
+
+3. Carry on from [step 6 below](#6-install-it-permanently), skipping its first `Copy-Item` command: add the Start menu shortcut, launch it, and turn on **Start with Windows** if you want it.
+
+The first time you run it, Windows SmartScreen will probably warn you because the app isn't code-signed. See [Troubleshooting](#troubleshooting).
+
+To check the download wasn't corrupted, compare its SHA-256 hash with the one in the release notes:
+
+```powershell
+Get-FileHash FocusWidget-1.0.0-win-x64.zip
+```
+
+### Option B: build from source
+
+You build the widget once from source, which gives you a standalone `FocusWidget.exe`, then copy it somewhere permanent.
 
 ### 1. Prerequisites
 
@@ -65,8 +90,6 @@ git clone https://github.com/danny19862025/focus-widget.git
 ```powershell
 cd focus-widget
 ```
-
-If the repository is private, sign in first with the [GitHub CLI](https://cli.github.com/) (`gh auth login`) or use GitHub Desktop.
 
 ### 3. Install dependencies
 
@@ -116,7 +139,13 @@ To have it open every time you sign in, right-click the tray icon and tick **Sta
 
 ### Updating
 
-Pull the latest code, rebuild, quit the running widget from the tray, then copy the new build over the old one:
+**From a download:** quit the widget from the tray, download the new release zip, then replace the installed files with it (change the file name to match the version you downloaded):
+
+```powershell
+Expand-Archive FocusWidget-1.0.0-win-x64.zip $env:TEMP\FocusWidget-update -Force; Copy-Item -Recurse -Force $env:TEMP\FocusWidget-update\FocusWidget-win32-x64\* "$env:LOCALAPPDATA\Programs\FocusWidget"; Remove-Item -Recurse -Force $env:TEMP\FocusWidget-update
+```
+
+**From source:** pull the latest code, rebuild, quit the running widget from the tray, then copy the new build over the old one:
 
 ```powershell
 git pull
