@@ -43,10 +43,10 @@ There are two ways in: download the ready-made app (quickest), or build it yours
 ### Option A: download (recommended)
 
 1. Go to the [latest release](https://github.com/danny19862025/focus-widget/releases/latest) and download `FocusWidget-1.0.0-win-x64.zip` (about 155 MB).
-2. Unzip it into your user programs folder. From the folder you downloaded to, run:
+2. Unzip it into your user programs folder. From the folder you downloaded to, run this. It replaces any earlier copy; your settings and streak are stored elsewhere and are kept:
 
 ```powershell
-Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget
+Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget" -ErrorAction Ignore; Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget
 ```
 
    Or unzip it with File Explorer and move the `FocusWidget-win32-x64` folder anywhere you like.

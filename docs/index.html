@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus widget — a quiet desk for deep work on Windows</title>
+  <meta name="description" content="A soft-UI focus widget for the Windows desktop: timer dial, generated ambience, 4-7-8 breathing, do-not-disturb and a day streak in one small panel.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Focus widget home">
+      <img src="favicon.png" alt="" width="22" height="22">
+      <span>Focus widget<small>for Windows</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#help">Help</a>
+      <a href="https://github.com/danny19862025/focus-widget">GitHub</a>
+    </nav>
+    <a class="btn btn-line" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">Download</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <h1>A quiet desk<br>for <em>deep work.</em></h1>
+        <p class="lede">A soft focus panel that sits on your Windows desktop. A timer dial, rain or brown noise, a breathing guide and your streak in one place, then out of sight in the tray when you need the screen.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-line" href="#install">Installation guide</a>
+        </div>
+        <p class="meta">v1.0.0 · Windows 10 / 11 · 64-bit · zip, about 155 MB</p>
+      </div>
+
+      <figure class="hero-visual reveal">
+        <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+          <circle class="orbit-ring" cx="300" cy="300" r="280"/>
+          <circle class="orbit-ring faint" cx="300" cy="300" r="220"/>
+          <circle class="orbit-arc" cx="300" cy="300" r="280" pathLength="100"/>
+          <circle class="orbit-dot" cx="300" cy="20" r="5"/>
+        </svg>
+        <img src="widget-hero.png" width="404" height="794"
+             alt="The focus widget mid-block: 24:58 left on the timer dial, rain ambience, volume at 64%, breathing guide on inhale">
+        <figcaption>Mid-block, as it sits on the desktop.</figcaption>
+      </figure>
+    </section>
+
+    <ul class="specs reveal" aria-label="At a glance">
+      <li><b>15 – 60 min</b><span>Focus blocks</span></li>
+      <li><b>3 soundscapes</b><span>Generated, no files</span></li>
+      <li><b>No account</b><span>Fully offline</span></li>
+      <li><b>Source</b><span>On GitHub</span></li>
+    </ul>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <h2>Six small instruments,<br>one surface.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="tag">Timer dial</p>
+          <h3>Blocks you can see</h3>
+          <p>An orange arc and needle sweep round as the block runs. Click the dial to pick 15, 25, 45 or 60 minutes; <b>+</b> adds five more mid-block.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Ambience</p>
+          <h3>Rain, brown noise, low tide</h3>
+          <p>Soundscapes generated live by the app. Two orange blobs melt together and pull apart in time with the sound.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Volume tube</p>
+          <h3>Pour the level</h3>
+          <p>A liquid tube sets the ambience volume. Drag it, scroll over it, or use the arrow keys.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Breathe</p>
+          <h3>Four rounds of 4-7-8</h3>
+          <p>Inhale for four, hold for seven, exhale for eight. The orb swells and settles with each step.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Do not disturb</p>
+          <h3>Silence the chime</h3>
+          <p>One switch mutes the widget's end-of-block chime and alert. Windows' own notification settings stay as they are.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Day streak</p>
+          <h3>A ring that fills</h3>
+          <p>Counts days in a row with at least one finished block. The ring fills as you work toward four blocks a day.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow" aria-labelledby="flow-title">
+      <div class="section-head reveal">
+        <h2 id="flow-title">How a block runs.</h2>
+        <p class="lede">Start it, then forget it. The widget keeps time while it sits in the tray.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="tag">Start</span><p>Press <b>start focus</b>. The pill turns orange and the dial begins its sweep.</p></li>
+        <li><span class="tag">Hide</span><p>Send the widget to the tray. Timing stays accurate while it's out of sight.</p></li>
+        <li><span class="tag">Chime</span><p>A soft two-note chime marks the end. The block is logged and your streak moves on.</p></li>
+        <li><span class="tag">Break</span><p>A five-minute break is queued. When it ends, the next focus block is ready.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="install">
+      <div class="section-head reveal">
+        <h2>Install it<br>in five minutes.</h2>
+        <p class="lede">Download the ready-made app, or build it yourself from source. Either way you end up with a standalone <code>FocusWidget.exe</code> that needs nothing else installed.</p>
+      </div>
+
+      <div class="install reveal">
+        <div class="tabs" role="tablist" aria-label="Install method">
+          <button role="tab" id="tab-download" aria-controls="panel-download" aria-selected="true">Download</button>
+          <button role="tab" id="tab-source" aria-controls="panel-source" aria-selected="false" tabindex="-1">Build from source</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-download" aria-labelledby="tab-download">
+          <ol class="guide">
+            <li>
+              <h3>Download the zip</h3>
+              <p>Get <code>FocusWidget-1.0.0-win-x64.zip</code> (about 155 MB) from the <a href="https://github.com/danny19862025/focus-widget/releases/latest">latest release</a>.</p>
+              <a class="btn btn-solid small" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">Download v1.0.0</a>
+            </li>
+            <li>
+              <h3>Unzip it into your programs folder</h3>
+              <p>Open PowerShell in the folder you downloaded to and run this. It replaces any earlier copy; your settings and streak are stored elsewhere and are kept.</p>
+              <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget" -ErrorAction Ignore; Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget</code></pre>
+            </li>
+            <li>
+              <h3>Add a Start menu shortcut</h3>
+              <p>So you can launch it like any other app.</p>
+              <pre><code>$shell = New-Object -ComObject WScript.Shell; $lnk = $shell.CreateShortcut("$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"); $lnk.TargetPath = "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"; $lnk.Save()</code></pre>
+            </li>
+            <li>
+              <h3>Launch it</h3>
+              <p>Search the Start menu for <b>Focus Widget</b>, or run:</p>
+              <pre><code>&amp; "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"</code></pre>
+              <p class="note">The app isn't code-signed, so Windows SmartScreen may say it "protected your PC". Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+            </li>
+            <li>
+              <h3>Open it at sign-in (optional)</h3>
+              <p>Right-click the tray icon, an orange dot on a sage tile, and tick <b>Start with Windows</b>.</p>
+            </li>
+          </ol>
+          <div class="checksum">
+            <p class="tag">Verify the download</p>
+            <pre><code>Get-FileHash FocusWidget-1.0.0-win-x64.zip</code></pre>
+            <p>SHA-256 should be <code class="hash">313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</code></p>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-source" aria-labelledby="tab-source" hidden>
+          <ol class="guide">
+            <li>
+              <h3>Install the tools</h3>
+              <p>You need <a href="https://nodejs.org/">Node.js</a> 20 or newer and <a href="https://git-scm.com/download/win">Git</a>.</p>
+            </li>
+            <li>
+              <h3>Get the code</h3>
+              <pre><code>git clone https://github.com/danny19862025/focus-widget.git; cd focus-widget</code></pre>
+            </li>
+            <li>
+              <h3>Install dependencies and try it</h3>
+              <p>This downloads Electron, about 100 MB, then opens the widget.</p>
+              <pre><code>npm install; npm start</code></pre>
+            </li>
+            <li>
+              <h3>Build the exe</h3>
+              <p>Creates <code>dist\FocusWidget-win32-x64\</code>, a self-contained folder.</p>
+              <pre><code>npm run package</code></pre>
+            </li>
+            <li>
+              <h3>Install your build</h3>
+              <pre><code>Copy-Item -Recurse -Force dist\FocusWidget-win32-x64 "$env:LOCALAPPDATA\Programs\FocusWidget"</code></pre>
+              <p>Then add the Start menu shortcut from the Download tab, step 3.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="aside-grid">
+        <div class="card reveal">
+          <p class="tag">Update</p>
+          <p>Quit from the tray, then repeat step 2 with the new zip. Settings and streak carry over.</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Uninstall</p>
+          <p>Untick <b>Start with Windows</b>, quit, then delete the app and its shortcut:</p>
+          <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget"; Remove-Item "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"</code></pre>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Your data</p>
+          <p>Settings, streak and window position live only on your PC, in <code>%APPDATA%\focus-widget</code>. The widget makes no network requests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="section-head reveal">
+        <h2>Troubleshooting.</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>I can't see the widget</summary>
+          <p>It may be hidden, or on a monitor that's no longer connected. Click the tray icon, or right-click it and choose <b>Reset position</b> to bring it to the top-right of your main screen.</p>
+        </details>
+        <details>
+          <summary>I can't find the tray icon</summary>
+          <p>Click the <b>^</b> arrow at the right end of the taskbar. Drag the icon onto the taskbar to keep it visible.</p>
+        </details>
+        <details>
+          <summary>There's no sound</summary>
+          <p>Make sure the volume tube isn't at 0% and that you pressed play under the ambience screen. Do not disturb mutes only the end-of-block chime, not the ambience.</p>
+        </details>
+        <details>
+          <summary>No pop-up when a block ends</summary>
+          <p>Check Do not disturb is off. Windows may also hold back alerts from apps without a Start menu shortcut, or while its own Focus mode is on. The chime still plays.</p>
+        </details>
+        <details>
+          <summary>Opening it again does nothing</summary>
+          <p>Only one copy runs at a time. A second launch brings the existing widget back into view.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Focus widget · v1.0.0 · <a href="https://github.com/danny19862025/focus-widget">Source on GitHub</a></p>
+    <p class="credit">Visual direction inspired by a soft-UI focus concept by <a href="https://www.instagram.com/uxmurad/">@uxmurad</a>.</p>
+  </footer>
+</body>
+</html>
