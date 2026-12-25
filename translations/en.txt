@@ -1,0 +1,104 @@
+1 | Focus widget — a quiet desk for deep work on Windows
+2 | A soft-UI focus widget for the Windows desktop: timer dial, generated ambience, 4-7-8 breathing, do-not-disturb and a day streak in one small panel.
+3 | Focus widget<1>for Windows</1>
+4 | Focus widget home
+5 | Features
+6 | Install
+7 | Help
+= | GitHub
+9 | Primary
+10 | Download
+11 | A quiet desk<1/>for <2>deep work.</2>
+12 | A soft focus panel that sits on your Windows desktop. A timer dial, rain or brown noise, a breathing guide and your streak in one place, then out of sight in the tray when you need the screen.
+13 | <1/> Download for Windows
+14 | Installation guide
+15 | v1.0.0 · Windows 10 / 11 · 64-bit · zip, about 155 MB
+16 | The focus widget mid-block: 24:58 left on the timer dial, rain ambience, volume at 64%, breathing guide on inhale
+17 | Mid-block, as it sits on the desktop.
+18 | 15 – 60 min
+19 | Focus blocks
+20 | 3 soundscapes
+21 | Generated, no files
+22 | No account
+23 | Fully offline
+24 | Source
+25 | On GitHub
+26 | At a glance
+27 | Six small instruments,<1/>one surface.
+28 | Timer dial
+29 | Blocks you can see
+30 | An orange arc and needle sweep round as the block runs. Click the dial to pick 15, 25, 45 or 60 minutes; <1>+</1> adds five more mid-block.
+31 | Ambience
+32 | Rain, brown noise, low tide
+33 | Soundscapes generated live by the app. Two orange blobs melt together and pull apart in time with the sound.
+34 | Volume tube
+35 | Pour the level
+36 | A liquid tube sets the ambience volume. Drag it, scroll over it, or use the arrow keys.
+37 | Breathe
+38 | Four rounds of 4-7-8
+39 | Inhale for four, hold for seven, exhale for eight. The orb swells and settles with each step.
+40 | Do not disturb
+41 | Silence the chime
+42 | One switch mutes the widget's end-of-block chime and alert. Windows' own notification settings stay as they are.
+43 | Day streak
+44 | A ring that fills
+45 | Counts days in a row with at least one finished block. The ring fills as you work toward four blocks a day.
+46 | How a block runs.
+47 | Start it, then forget it. The widget keeps time while it sits in the tray.
+48 | Start
+49 | Press <1>start focus</1>. The pill turns orange and the dial begins its sweep.
+50 | Hide
+51 | Send the widget to the tray. Timing stays accurate while it's out of sight.
+52 | Chime
+53 | A soft two-note chime marks the end. The block is logged and your streak moves on.
+54 | Break
+55 | A five-minute break is queued. When it ends, the next focus block is ready.
+56 | Install it<1/>in five minutes.
+57 | Download the ready-made app, or build it yourself from source. Either way you end up with a standalone <1>FocusWidget.exe</1> that needs nothing else installed.
+58 | Build from source
+59 | Install method
+60 | Download the zip
+61 | Get <1>FocusWidget-1.0.0-win-x64.zip</1> (about 155 MB) from the <2>latest release</2>.
+62 | Download v1.0.0
+63 | Unzip it into your programs folder
+64 | Open PowerShell in the folder you downloaded to and run this. It replaces any earlier copy; your settings and streak are stored elsewhere and are kept.
+65 | Add a Start menu shortcut
+66 | So you can launch it like any other app.
+67 | Launch it
+68 | Search the Start menu for <1>Focus Widget</1>, or run:
+69 | The app isn't code-signed, so Windows SmartScreen may say it "protected your PC". Choose <1>More info</1>, then <2>Run anyway</2>.
+70 | Open it at sign-in (optional)
+71 | Right-click the tray icon, an orange dot on a sage tile, and tick <1>Start with Windows</1>.
+72 | Verify the download
+73 | SHA-256 should be <1>313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</1>
+74 | Install the tools
+75 | You need <1>Node.js</1> 20 or newer and <2>Git</2>.
+76 | Get the code
+77 | Install dependencies and try it
+78 | This downloads Electron, about 100 MB, then opens the widget.
+79 | Build the exe
+80 | Creates <1>dist\FocusWidget-win32-x64\</1>, a self-contained folder.
+81 | Install your build
+82 | Then add the Start menu shortcut from the Download tab, step 3.
+83 | Update
+84 | Quit from the tray, then repeat step 2 with the new zip. Settings and streak carry over.
+85 | Uninstall
+86 | Untick <1>Start with Windows</1>, quit, then delete the app and its shortcut:
+87 | Your data
+88 | Settings, streak and window position live only on your PC, in <1>%APPDATA%\focus-widget</1>. The widget makes no network requests.
+89 | Troubleshooting.
+90 | I can't see the widget
+91 | It may be hidden, or on a monitor that's no longer connected. Click the tray icon, or right-click it and choose <1>Reset position</1> to bring it to the top-right of your main screen.
+92 | I can't find the tray icon
+93 | Click the <1>^</1> arrow at the right end of the taskbar. Drag the icon onto the taskbar to keep it visible.
+94 | There's no sound
+95 | Make sure the volume tube isn't at 0% and that you pressed play under the ambience screen. Do not disturb mutes only the end-of-block chime, not the ambience.
+96 | No pop-up when a block ends
+97 | Check Do not disturb is off. Windows may also hold back alerts from apps without a Start menu shortcut, or while its own Focus mode is on. The chime still plays.
+98 | Opening it again does nothing
+99 | Only one copy runs at a time. A second launch brings the existing widget back into view.
+100 | Focus widget · v1.0.0 · <1>Source on GitHub</1>
+101 | Visual direction inspired by a soft-UI focus concept by <1>@uxmurad</1>.
+102 | Copy
+103 | Copied
+104 | Select & copy

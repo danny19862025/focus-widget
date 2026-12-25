@@ -1,0 +1,103 @@
+1 | Focus widget — ein ruhiger Schreibtisch für konzentriertes Arbeiten unter Windows
+2 | Ein Fokus-Widget in weichem Design für den Windows-Desktop: Timer, erzeugte Klangkulisse, 4-7-8-Atmung, Nicht stören und Tagesserie in einem kleinen Fenster.
+3 | Focus widget<1>für Windows</1>
+4 | Startseite von Focus widget
+5 | Funktionen
+6 | Installieren
+7 | Hilfe
+9 | Hauptnavigation
+10 | Herunterladen
+11 | Ein ruhiger Platz<1/>für <2>tiefe Arbeit.</2>
+12 | Ein schlichtes Fokus-Fenster auf deinem Windows-Desktop. Timer, Regen oder braunes Rauschen, Atemübung und deine Serie an einem Ort. Brauchst du den Bildschirm, verschwindet es im Infobereich.
+13 | <1/> Für Windows herunterladen
+14 | Installationsanleitung
+15 | v1.0.0 · Windows 10 / 11 · 64 Bit · zip, etwa 155 MB
+16 | Das Widget mitten in einem Block: noch 24:58 auf dem Timer, Regen, Lautstärke 64 %, Atemführung beim Einatmen
+17 | Mitten im Block, so wie es auf dem Desktop liegt.
+18 | 15 – 60 Min.
+19 | Fokusblöcke
+20 | 3 Klangwelten
+21 | Erzeugt, ohne Dateien
+22 | Kein Konto
+23 | Komplett offline
+24 | Quellcode
+25 | Auf GitHub
+26 | Auf einen Blick
+27 | Sechs kleine Instrumente,<1/>eine Oberfläche.
+28 | Timer
+29 | Zeit, die man sieht
+30 | Ein orangefarbener Bogen mit Zeiger wandert mit dem Block. Klick auf das Zifferblatt und wähle 15, 25, 45 oder 60 Minuten; <1>+</1> verlängert unterwegs um fünf.
+31 | Klangkulisse
+32 | Regen, braunes Rauschen, Ebbe
+33 | Die App erzeugt die Klänge live. Zwei orangefarbene Tropfen verschmelzen und trennen sich im Takt des Klangs.
+34 | Lautstärkerohr
+35 | Pegel einschenken
+36 | Ein Rohr mit Flüssigkeit regelt die Lautstärke. Ziehen, mit dem Mausrad scrollen oder die Pfeiltasten benutzen.
+37 | Atmen
+38 | Vier Runden 4-7-8
+39 | Vier einatmen, sieben halten, acht ausatmen. Die Kugel wächst und beruhigt sich mit jedem Schritt.
+40 | Nicht stören
+41 | Den Gong stummschalten
+42 | Ein Schalter stellt Gong und Hinweis am Blockende stumm. Die Benachrichtigungseinstellungen von Windows bleiben, wie sie sind.
+43 | Tagesserie
+44 | Ein Ring, der sich füllt
+45 | Zählt die Tage in Folge mit mindestens einem abgeschlossenen Block. Der Ring füllt sich bis zu vier Blöcken am Tag.
+46 | So läuft ein Block ab.
+47 | Starten und vergessen. Das Widget misst die Zeit auch im Infobereich weiter.
+48 | Start
+49 | Klick auf <1>start focus</1>. Die Schaltfläche wird orange und der Zeiger läuft los.
+50 | Ausblenden
+51 | Schick das Widget in den Infobereich. Die Zeit bleibt auch dann genau.
+52 | Gong
+53 | Ein sanfter Zweiklang markiert das Ende. Der Block wird gespeichert und deine Serie wächst.
+54 | Pause
+55 | Eine Pause von fünf Minuten steht bereit. Danach wartet schon der nächste Block.
+56 | Installiert<1/>in fünf Minuten.
+57 | Lade die fertige App herunter oder baue sie selbst aus dem Quellcode. In beiden Fällen bekommst du eine eigenständige <1>FocusWidget.exe</1>, die nichts weiter braucht.
+58 | Aus Quellcode bauen
+59 | Installationsweg
+60 | Zip herunterladen
+61 | Hol dir <1>FocusWidget-1.0.0-win-x64.zip</1> (etwa 155 MB) aus der <2>neuesten Version</2>.
+62 | v1.0.0 herunterladen
+63 | In den Programmordner entpacken
+64 | Öffne PowerShell im Download-Ordner und führe das hier aus. Eine frühere Kopie wird ersetzt; Einstellungen und Serie liegen woanders und bleiben erhalten.
+65 | Verknüpfung im Startmenü anlegen
+66 | Damit du es wie jede andere App startest.
+67 | Starten
+68 | Such im Startmenü nach <1>Focus Widget</1> oder führe aus:
+69 | Die App ist nicht signiert, daher meldet Windows SmartScreen vielleicht, der Computer wurde „durch Windows geschützt“. Wähle <1>Weitere Informationen</1> und dann <2>Trotzdem ausführen</2>.
+70 | Bei der Anmeldung öffnen (optional)
+71 | Rechtsklick auf das Symbol im Infobereich, ein orangefarbener Punkt auf salbeigrünem Grund, und <1>Start with Windows</1> ankreuzen.
+72 | Download prüfen
+73 | Der SHA-256-Wert muss lauten: <1>313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</1>
+74 | Werkzeuge installieren
+75 | Du brauchst <1>Node.js</1> 20 oder neuer und <2>Git</2>.
+76 | Code holen
+77 | Abhängigkeiten installieren und ausprobieren
+78 | Das lädt Electron herunter, etwa 100 MB, und öffnet dann das Widget.
+79 | Die exe bauen
+80 | Erzeugt <1>dist\FocusWidget-win32-x64\</1>, einen eigenständigen Ordner.
+81 | Eigenen Build installieren
+82 | Leg danach die Startmenü-Verknüpfung an, Schritt 3 im Reiter Herunterladen.
+83 | Aktualisieren
+84 | Über den Infobereich beenden und Schritt 2 mit dem neuen Zip wiederholen. Einstellungen und Serie bleiben erhalten.
+85 | Deinstallieren
+86 | Häkchen bei <1>Start with Windows</1> entfernen, beenden, dann App und Verknüpfung löschen:
+87 | Deine Daten
+88 | Einstellungen, Serie und Fensterposition liegen nur auf deinem PC, in <1>%APPDATA%\focus-widget</1>. Das Widget stellt keine Netzwerkanfragen.
+89 | Problemlösung.
+90 | Ich sehe das Widget nicht
+91 | Vielleicht ist es ausgeblendet oder liegt auf einem nicht mehr angeschlossenen Monitor. Klick auf das Symbol im Infobereich oder wähle per Rechtsklick <1>Reset position</1>, um es oben rechts auf den Hauptbildschirm zu holen.
+92 | Ich finde das Symbol nicht
+93 | Klick auf den Pfeil <1>^</1> rechts in der Taskleiste. Zieh das Symbol auf die Taskleiste, damit es sichtbar bleibt.
+94 | Es ist nichts zu hören
+95 | Prüfe, ob das Lautstärkerohr nicht auf 0 % steht und du unter der Klanganzeige auf Wiedergabe gedrückt hast. Nicht stören schaltet nur den Gong am Blockende stumm, nicht die Klangkulisse.
+96 | Kein Hinweis am Ende eines Blocks
+97 | Prüfe, ob Nicht stören aus ist. Auch Windows kann Hinweise zurückhalten, etwa von Apps ohne Startmenü-Verknüpfung oder während der eigene Fokusmodus läuft. Der Gong ertönt trotzdem.
+98 | Erneutes Öffnen bewirkt nichts
+99 | Es läuft immer nur eine Kopie. Ein zweiter Start holt das vorhandene Widget wieder hervor.
+100 | Focus widget · v1.0.0 · <1>Quellcode auf GitHub</1>
+101 | Gestaltung inspiriert von einem Soft-UI-Fokuskonzept von <1>@uxmurad</1>.
+102 | Kopieren
+103 | Kopiert
+104 | Markieren und kopieren

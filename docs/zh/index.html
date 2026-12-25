@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus widget — Windows 上专注工作的安静书桌</title>
+  <meta name="description" content="适用于 Windows 桌面的柔和风格专注小组件：计时表盘、实时生成的环境音、4-7-8 呼吸法、勿扰模式和连续天数，都在一个小面板里。">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="../favicon.png">
+  <link rel="canonical" href="https://danny19862025.github.io/focus-widget/zh/">
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://danny19862025.github.io/focus-widget/">
+  <link rel="alternate" hreflang="fa" href="https://danny19862025.github.io/focus-widget/fa/">
+  <link rel="alternate" hreflang="es" href="https://danny19862025.github.io/focus-widget/es/">
+  <link rel="alternate" hreflang="fr" href="https://danny19862025.github.io/focus-widget/fr/">
+  <link rel="alternate" hreflang="de" href="https://danny19862025.github.io/focus-widget/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danny19862025.github.io/focus-widget/pt/">
+  <link rel="alternate" hreflang="ar" href="https://danny19862025.github.io/focus-widget/ar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danny19862025.github.io/focus-widget/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://danny19862025.github.io/focus-widget/">
+  <!-- /hreflang -->
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../lang.css">
+  <script type="application/json" id="js-text">{
+ "Copy": "复制",
+ "Copied": "已复制",
+ "Select & copy": "选中并复制"
+}</script>
+  <script src="../i18n.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Focus widget 首页">
+      <img src="../favicon.png" alt="" width="22" height="22">
+      <span>Focus widget<small>Windows 版</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#features">功能</a>
+      <a href="#install">安装</a>
+      <a href="#help">帮助</a>
+      <a href="https://github.com/danny19862025/focus-widget">GitHub</a>
+    </nav>
+    <!-- languages --><details class="lang" translate="no"><summary aria-label="Language: 简体中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"/></svg><span class="lang-name">简体中文</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li></ul></details><!-- /languages -->
+    <a class="btn btn-line" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">下载</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <h1>一张安静的书桌<br>留给<em>深度工作。</em></h1>
+        <p class="lede">一块柔和的专注面板，停在你的 Windows 桌面上。计时表盘、雨声或棕噪音、呼吸引导和连续天数都在一处；需要屏幕时，它就收进系统托盘。</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> 下载 Windows 版
+          </a>
+          <a class="btn btn-line" href="#install">安装指南</a>
+        </div>
+        <p class="meta">v1.0.0 · Windows 10 / 11 · 64 位 · zip，约 155 MB</p>
+      </div>
+
+      <figure class="hero-visual reveal">
+        <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+          <circle class="orbit-ring" cx="300" cy="300" r="280"/>
+          <circle class="orbit-ring faint" cx="300" cy="300" r="220"/>
+          <circle class="orbit-arc" cx="300" cy="300" r="280" pathLength="100"/>
+          <circle class="orbit-dot" cx="300" cy="20" r="5"/>
+        </svg>
+        <img src="../widget-hero.png" width="404" height="794"
+             alt="专注时段进行中的小组件：表盘剩余 24:58，雨声环境音，音量 64%，呼吸引导处于吸气阶段">
+        <figcaption>专注进行中，它在桌面上的样子。</figcaption>
+      </figure>
+    </section>
+
+    <ul class="specs reveal" aria-label="概览">
+      <li><b>15 – 60 分钟</b><span>专注时段</span></li>
+      <li><b>3 种环境音</b><span>实时生成，无需文件</span></li>
+      <li><b>无需账号</b><span>完全离线</span></li>
+      <li><b>源代码</b><span>在 GitHub 上</span></li>
+    </ul>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <h2>六件小工具，<br>一个面板。</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="tag">计时表盘</p>
+          <h3>看得见的时间</h3>
+          <p>橙色圆弧和指针随时段推进而转动。点击表盘可选 15、25、45 或 60 分钟；按 <b>+</b> 可中途再加五分钟。</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">环境音</p>
+          <h3>雨声、棕噪音、退潮</h3>
+          <p>声音由应用实时生成。两团橙色随着声音融合又分开。</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">音量管</p>
+          <h3>倒出合适的音量</h3>
+          <p>用一根液体管调节环境音音量。可以拖动、在上面滚动滚轮，或使用方向键。</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">呼吸</p>
+          <h3>四轮 4-7-8</h3>
+          <p>吸气四拍，屏息七拍，呼气八拍。圆球随每一步膨胀、平息。</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">勿扰</p>
+          <h3>关掉提示音</h3>
+          <p>一个开关即可关闭小组件的结束提示音和提醒。Windows 自身的通知设置保持不变。</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">连续天数</p>
+          <h3>逐渐填满的圆环</h3>
+          <p>统计每天至少完成一个时段的连续天数。每天朝四个时段前进，圆环就会逐渐填满。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow" aria-labelledby="flow-title">
+      <div class="section-head reveal">
+        <h2 id="flow-title">一个时段如何进行。</h2>
+        <p class="lede">开始后就不用管它。小组件在托盘里也会继续计时。</p>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="tag">开始</span><p>按下 <b>start focus</b>。按钮变成橙色，表盘开始转动。</p></li>
+        <li><span class="tag">隐藏</span><p>把小组件收进托盘。看不见时计时依然准确。</p></li>
+        <li><span class="tag">提示音</span><p>柔和的双音提示标志结束。时段会被记录，连续天数随之增加。</p></li>
+        <li><span class="tag">休息</span><p>五分钟休息已经排好。休息结束，下一个时段随时可以开始。</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="install">
+      <div class="section-head reveal">
+        <h2>五分钟<br>装好。</h2>
+        <p class="lede">下载现成的应用，或自己从源代码构建。两种方式都会得到独立的 <code>FocusWidget.exe</code>，无需再安装其他东西。</p>
+      </div>
+
+      <div class="install reveal">
+        <div class="tabs" role="tablist" aria-label="安装方式">
+          <button role="tab" id="tab-download" aria-controls="panel-download" aria-selected="true">下载</button>
+          <button role="tab" id="tab-source" aria-controls="panel-source" aria-selected="false" tabindex="-1">从源代码构建</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-download" aria-labelledby="tab-download">
+          <ol class="guide">
+            <li>
+              <h3>下载 zip</h3>
+              <p>从<a href="https://github.com/danny19862025/focus-widget/releases/latest">最新版本</a>获取 <code>FocusWidget-1.0.0-win-x64.zip</code>（约 155 MB）。</p>
+              <a class="btn btn-solid small" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">下载 v1.0.0</a>
+            </li>
+            <li>
+              <h3>解压到你的程序文件夹</h3>
+              <p>在下载文件夹中打开 PowerShell 并运行下面的命令。它会替换旧版本；你的设置和连续天数存放在别处，会保留下来。</p>
+              <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget" -ErrorAction Ignore; Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget</code></pre>
+            </li>
+            <li>
+              <h3>添加开始菜单快捷方式</h3>
+              <p>这样就能像其他应用一样启动它。</p>
+              <pre><code>$shell = New-Object -ComObject WScript.Shell; $lnk = $shell.CreateShortcut("$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"); $lnk.TargetPath = "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"; $lnk.Save()</code></pre>
+            </li>
+            <li>
+              <h3>启动</h3>
+              <p>在开始菜单搜索 <b>Focus Widget</b>，或运行：</p>
+              <pre><code>&amp; "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"</code></pre>
+              <p class="note">应用没有代码签名，因此 Windows SmartScreen 可能提示“Windows 已保护你的电脑”。选择<b>更多信息</b>，再选择<b>仍要运行</b>。</p>
+            </li>
+            <li>
+              <h3>登录时自动打开（可选）</h3>
+              <p>右键点击托盘图标（灰绿色方块上的橙色圆点），勾选 <b>Start with Windows</b>。</p>
+            </li>
+          </ol>
+          <div class="checksum">
+            <p class="tag">校验下载文件</p>
+            <pre><code>Get-FileHash FocusWidget-1.0.0-win-x64.zip</code></pre>
+            <p>SHA-256 应为 <code class="hash">313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</code></p>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-source" aria-labelledby="tab-source" hidden>
+          <ol class="guide">
+            <li>
+              <h3>安装工具</h3>
+              <p>你需要 <a href="https://nodejs.org/">Node.js</a> 20 或更高版本，以及 <a href="https://git-scm.com/download/win">Git</a>。</p>
+            </li>
+            <li>
+              <h3>获取代码</h3>
+              <pre><code>git clone https://github.com/danny19862025/focus-widget.git; cd focus-widget</code></pre>
+            </li>
+            <li>
+              <h3>安装依赖并试用</h3>
+              <p>这会下载约 100 MB 的 Electron，然后打开小组件。</p>
+              <pre><code>npm install; npm start</code></pre>
+            </li>
+            <li>
+              <h3>构建 exe</h3>
+              <p>生成独立文件夹 <code>dist\FocusWidget-win32-x64\</code>。</p>
+              <pre><code>npm run package</code></pre>
+            </li>
+            <li>
+              <h3>安装你构建的版本</h3>
+              <pre><code>Copy-Item -Recurse -Force dist\FocusWidget-win32-x64 "$env:LOCALAPPDATA\Programs\FocusWidget"</code></pre>
+              <p>然后按“下载”标签页的第 3 步添加开始菜单快捷方式。</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="aside-grid">
+        <div class="card reveal">
+          <p class="tag">更新</p>
+          <p>从托盘退出，然后用新的 zip 重复第 2 步。设置和连续天数会保留。</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">卸载</p>
+          <p>取消勾选 <b>Start with Windows</b>，退出，然后删除应用及其快捷方式：</p>
+          <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget"; Remove-Item "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"</code></pre>
+        </div>
+        <div class="card reveal">
+          <p class="tag">你的数据</p>
+          <p>设置、连续天数和窗口位置只保存在你的电脑上，位于 <code>%APPDATA%\focus-widget</code>。小组件不发送任何网络请求。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="section-head reveal">
+        <h2>疑难解答。</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>看不到小组件</summary>
+          <p>它可能被隐藏了，或停在已断开的显示器上。点击托盘图标，或右键点击并选择 <b>Reset position</b>，让它回到主屏幕右上角。</p>
+        </details>
+        <details>
+          <summary>找不到托盘图标</summary>
+          <p>点击任务栏右端的 <b>^</b> 箭头。把图标拖到任务栏上即可一直显示。</p>
+        </details>
+        <details>
+          <summary>没有声音</summary>
+          <p>确认音量管不在 0%，并且已按下环境音画面下方的播放键。勿扰只关闭时段结束的提示音，不影响环境音。</p>
+        </details>
+        <details>
+          <summary>时段结束时没有弹出提醒</summary>
+          <p>确认勿扰已关闭。Windows 也可能拦截没有开始菜单快捷方式的应用的提醒，或在其自带的专注模式开启时拦截。提示音仍会播放。</p>
+        </details>
+        <details>
+          <summary>再次打开没有反应</summary>
+          <p>同一时间只运行一个实例。再次启动会让已有的小组件重新显示。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Focus widget · v1.0.0 · <a href="https://github.com/danny19862025/focus-widget">GitHub 源代码</a></p>
+    <p class="credit">视觉方向的灵感来自 <a href="https://www.instagram.com/uxmurad/">@uxmurad</a> 的柔和风格专注概念设计。</p>
+  </footer>
+</body>
+</html>

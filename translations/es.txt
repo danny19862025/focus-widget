@@ -1,0 +1,103 @@
+1 | Focus widget — un escritorio tranquilo para concentrarte en Windows
+2 | Un widget de concentración de aspecto suave para el escritorio de Windows: temporizador, sonido ambiente generado, respiración 4-7-8, no molestar y racha de días en un pequeño panel.
+3 | Focus widget<1>para Windows</1>
+4 | Inicio de Focus widget
+5 | Funciones
+6 | Instalar
+7 | Ayuda
+9 | Navegación principal
+10 | Descargar
+11 | Un escritorio tranquilo<1/>para <2>concentrarte.</2>
+12 | Un panel suave que vive en tu escritorio de Windows. Temporizador, lluvia o ruido marrón, guía de respiración y tu racha en un solo sitio; y cuando necesitas la pantalla, se esconde en la bandeja.
+13 | <1/> Descargar para Windows
+14 | Guía de instalación
+15 | v1.0.0 · Windows 10 / 11 · 64 bits · zip, unos 155 MB
+16 | El widget a mitad de un bloque: quedan 24:58 en el temporizador, ambiente de lluvia, volumen al 64 %, guía de respiración en inspirar
+17 | A mitad de un bloque, tal como se ve en el escritorio.
+18 | 15 – 60 min
+19 | Bloques de concentración
+20 | 3 ambientes
+21 | Generados, sin archivos
+22 | Sin cuenta
+23 | Totalmente sin conexión
+24 | Código
+25 | En GitHub
+26 | De un vistazo
+27 | Seis pequeños instrumentos,<1/>una superficie.
+28 | Temporizador
+29 | Bloques que se ven
+30 | Un arco y una aguja naranjas giran mientras avanza el bloque. Haz clic en el dial para elegir 15, 25, 45 o 60 minutos; <1>+</1> añade cinco más sobre la marcha.
+31 | Ambiente
+32 | Lluvia, ruido marrón, marea baja
+33 | La app genera los sonidos en vivo. Dos manchas naranjas se funden y se separan al ritmo del sonido.
+34 | Tubo de volumen
+35 | Sirve el nivel justo
+36 | Un tubo de líquido ajusta el volumen del ambiente. Arrástralo, usa la rueda sobre él o las teclas de flecha.
+37 | Respirar
+38 | Cuatro rondas de 4-7-8
+39 | Inspira en cuatro, aguanta siete, suelta en ocho. La esfera crece y se calma con cada paso.
+40 | No molestar
+41 | Silencia el aviso
+42 | Un interruptor silencia el sonido y el aviso de fin de bloque del widget. Los ajustes de notificaciones de Windows no cambian.
+43 | Racha de días
+44 | Un anillo que se llena
+45 | Cuenta los días seguidos con al menos un bloque terminado. El anillo se llena a medida que te acercas a cuatro bloques al día.
+46 | Así transcurre un bloque.
+47 | Empieza y olvídate. El widget sigue contando desde la bandeja.
+48 | Empezar
+49 | Pulsa <1>start focus</1>. El botón se vuelve naranja y el dial empieza a girar.
+50 | Ocultar
+51 | Manda el widget a la bandeja. El tiempo sigue siendo exacto aunque no lo veas.
+52 | Aviso
+53 | Un suave aviso de dos notas marca el final. El bloque queda registrado y tu racha avanza.
+54 | Descanso
+55 | Queda preparado un descanso de cinco minutos. Al terminar, el siguiente bloque está listo.
+56 | Instálalo<1/>en cinco minutos.
+57 | Descarga la app ya preparada o compílala desde el código. En ambos casos obtienes un <1>FocusWidget.exe</1> independiente que no necesita nada más.
+58 | Compilar desde el código
+59 | Método de instalación
+60 | Descarga el zip
+61 | Consigue <1>FocusWidget-1.0.0-win-x64.zip</1> (unos 155 MB) en la <2>última versión</2>.
+62 | Descargar v1.0.0
+63 | Descomprímelo en tu carpeta de programas
+64 | Abre PowerShell en la carpeta de la descarga y ejecuta esto. Sustituye cualquier copia anterior; tus ajustes y tu racha se guardan en otro sitio y se conservan.
+65 | Añade un acceso directo al menú Inicio
+66 | Así podrás abrirla como cualquier otra app.
+67 | Ábrelo
+68 | Busca <1>Focus Widget</1> en el menú Inicio o ejecuta:
+69 | La app no está firmada, así que Windows SmartScreen puede avisar de que «protegió su PC». Elige <1>Más información</1> y luego <2>Ejecutar de todas formas</2>.
+70 | Ábrelo al iniciar sesión (opcional)
+71 | Haz clic derecho en el icono de la bandeja, un punto naranja sobre un cuadro verde salvia, y marca <1>Start with Windows</1>.
+72 | Verifica la descarga
+73 | El SHA-256 debe ser <1>313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</1>
+74 | Instala las herramientas
+75 | Necesitas <1>Node.js</1> 20 o posterior y <2>Git</2>.
+76 | Obtén el código
+77 | Instala las dependencias y pruébalo
+78 | Esto descarga Electron, unos 100 MB, y abre el widget.
+79 | Compila el exe
+80 | Crea <1>dist\FocusWidget-win32-x64\</1>, una carpeta autónoma.
+81 | Instala tu compilación
+82 | Después añade el acceso directo del menú Inicio como en el paso 3 de la pestaña Descargar.
+83 | Actualizar
+84 | Sal desde la bandeja y repite el paso 2 con el nuevo zip. Los ajustes y la racha se conservan.
+85 | Desinstalar
+86 | Desmarca <1>Start with Windows</1>, sal y borra la app y su acceso directo:
+87 | Tus datos
+88 | Los ajustes, la racha y la posición de la ventana solo se guardan en tu PC, en <1>%APPDATA%\focus-widget</1>. El widget no hace ninguna petición de red.
+89 | Solución de problemas.
+90 | No veo el widget
+91 | Puede estar oculto o en un monitor que ya no está conectado. Haz clic en el icono de la bandeja, o clic derecho y elige <1>Reset position</1> para llevarlo arriba a la derecha de tu pantalla principal.
+92 | No encuentro el icono de la bandeja
+93 | Haz clic en la flecha <1>^</1> del extremo derecho de la barra de tareas. Arrastra el icono a la barra para que siempre se vea.
+94 | No hay sonido
+95 | Comprueba que el tubo de volumen no está al 0 % y que has pulsado reproducir bajo la pantalla de ambiente. No molestar solo silencia el aviso de fin de bloque, no el ambiente.
+96 | No aparece ningún aviso al terminar un bloque
+97 | Comprueba que No molestar está desactivado. Windows también puede retener avisos de apps sin acceso directo en el menú Inicio o mientras su propio modo Concentración está activo. El sonido se oye igualmente.
+98 | Abrirlo de nuevo no hace nada
+99 | Solo funciona una copia a la vez. Al abrirlo otra vez, el widget existente vuelve a mostrarse.
+100 | Focus widget · v1.0.0 · <1>Código en GitHub</1>
+101 | Dirección visual inspirada en un concepto de concentración soft-UI de <1>@uxmurad</1>.
+102 | Copiar
+103 | Copiado
+104 | Selecciona y copia

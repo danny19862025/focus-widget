@@ -1,0 +1,103 @@
+1 | Focus widget — un bureau au calme pour se concentrer sous Windows
+2 | Un widget de concentration tout en douceur pour le bureau Windows : minuteur, ambiance générée, respiration 4-7-8, mode ne pas déranger et série de jours dans un petit panneau.
+3 | Focus widget<1>pour Windows</1>
+4 | Accueil de Focus widget
+5 | Fonctions
+6 | Installer
+7 | Aide
+9 | Navigation principale
+10 | Télécharger
+11 | Un bureau au calme<1/>pour <2>se concentrer.</2>
+12 | Un panneau tout en douceur posé sur votre bureau Windows. Minuteur, pluie ou bruit brun, guide de respiration et série de jours au même endroit ; il se range dans la zone de notification dès que vous avez besoin de l’écran.
+13 | <1/> Télécharger pour Windows
+14 | Guide d’installation
+15 | v1.0.0 · Windows 10 / 11 · 64 bits · zip, environ 155 Mo
+16 | Le widget en plein bloc : 24:58 restantes au minuteur, ambiance pluie, volume à 64 %, guide de respiration sur l’inspiration
+17 | En plein bloc, tel qu’il apparaît sur le bureau.
+18 | 15 – 60 min
+19 | Blocs de concentration
+20 | 3 ambiances
+21 | Générées, sans fichiers
+22 | Sans compte
+23 | Entièrement hors ligne
+24 | Code source
+25 | Sur GitHub
+26 | En bref
+27 | Six petits instruments,<1/>une seule surface.
+28 | Minuteur
+29 | Du temps qui se voit
+30 | Un arc et une aiguille orange tournent à mesure que le bloc avance. Cliquez sur le cadran pour choisir 15, 25, 45 ou 60 minutes ; <1>+</1> en ajoute cinq en cours de route.
+31 | Ambiance
+32 | Pluie, bruit brun, marée basse
+33 | Des ambiances générées en direct par l’application. Deux gouttes orange se fondent et se séparent au rythme du son.
+34 | Tube de volume
+35 | Versez le niveau
+36 | Un tube de liquide règle le volume de l’ambiance. Faites-le glisser, utilisez la molette ou les touches fléchées.
+37 | Respirer
+38 | Quatre cycles de 4-7-8
+39 | Inspirez sur quatre, retenez sur sept, expirez sur huit. La sphère se gonfle et s’apaise à chaque étape.
+40 | Ne pas déranger
+41 | Faites taire le carillon
+42 | Un interrupteur coupe le carillon et l’alerte de fin de bloc du widget. Les réglages de notification de Windows ne changent pas.
+43 | Série de jours
+44 | Un anneau qui se remplit
+45 | Compte les jours d’affilée avec au moins un bloc terminé. L’anneau se remplit jusqu’à quatre blocs par jour.
+46 | Le déroulé d’un bloc.
+47 | Lancez-le, puis oubliez-le. Le widget garde le temps depuis la zone de notification.
+48 | Démarrer
+49 | Appuyez sur <1>start focus</1>. Le bouton devient orange et le cadran se met en marche.
+50 | Masquer
+51 | Envoyez le widget dans la zone de notification. Le décompte reste exact même hors de vue.
+52 | Carillon
+53 | Un doux carillon de deux notes marque la fin. Le bloc est enregistré et votre série avance.
+54 | Pause
+55 | Une pause de cinq minutes est prévue. À la fin, le bloc suivant est prêt.
+56 | Installez-le<1/>en cinq minutes.
+57 | Téléchargez l’application prête à l’emploi ou compilez-la depuis les sources. Dans les deux cas, vous obtenez un <1>FocusWidget.exe</1> autonome qui ne demande rien d’autre.
+58 | Compiler depuis les sources
+59 | Méthode d’installation
+60 | Téléchargez le zip
+61 | Récupérez <1>FocusWidget-1.0.0-win-x64.zip</1> (environ 155 Mo) dans la <2>dernière version</2>.
+62 | Télécharger v1.0.0
+63 | Décompressez-le dans votre dossier de programmes
+64 | Ouvrez PowerShell dans le dossier du téléchargement et exécutez ceci. Toute copie précédente est remplacée ; vos réglages et votre série sont stockés ailleurs et conservés.
+65 | Ajoutez un raccourci au menu Démarrer
+66 | Pour le lancer comme n’importe quelle application.
+67 | Lancez-le
+68 | Cherchez <1>Focus Widget</1> dans le menu Démarrer, ou exécutez :
+69 | L’application n’est pas signée : Windows SmartScreen peut indiquer qu’il a « protégé votre ordinateur ». Choisissez <1>Informations complémentaires</1>, puis <2>Exécuter quand même</2>.
+70 | Ouvrez-le à la connexion (facultatif)
+71 | Clic droit sur l’icône de la zone de notification, un point orange sur un carré vert sauge, puis cochez <1>Start with Windows</1>.
+72 | Vérifiez le téléchargement
+73 | Le SHA-256 doit être <1>313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</1>
+74 | Installez les outils
+75 | Il vous faut <1>Node.js</1> 20 ou plus récent et <2>Git</2>.
+76 | Récupérez le code
+77 | Installez les dépendances et essayez
+78 | Cette commande télécharge Electron, environ 100 Mo, puis ouvre le widget.
+79 | Compilez l’exe
+80 | Crée <1>dist\FocusWidget-win32-x64\</1>, un dossier autonome.
+81 | Installez votre version compilée
+82 | Ajoutez ensuite le raccourci du menu Démarrer, étape 3 de l’onglet Télécharger.
+83 | Mettre à jour
+84 | Quittez depuis la zone de notification, puis refaites l’étape 2 avec le nouveau zip. Réglages et série sont conservés.
+85 | Désinstaller
+86 | Décochez <1>Start with Windows</1>, quittez, puis supprimez l’application et son raccourci :
+87 | Vos données
+88 | Réglages, série et position de la fenêtre restent uniquement sur votre PC, dans <1>%APPDATA%\focus-widget</1>. Le widget n’envoie aucune requête réseau.
+89 | Dépannage.
+90 | Je ne vois pas le widget
+91 | Il est peut-être masqué, ou sur un écran débranché. Cliquez sur l’icône de la zone de notification, ou faites un clic droit et choisissez <1>Reset position</1> pour le ramener en haut à droite de l’écran principal.
+92 | Je ne trouve pas l’icône de notification
+93 | Cliquez sur la flèche <1>^</1> à droite de la barre des tâches. Faites glisser l’icône sur la barre pour la garder visible.
+94 | Il n’y a pas de son
+95 | Vérifiez que le tube de volume n’est pas à 0 % et que vous avez lancé la lecture sous l’écran d’ambiance. Le mode ne pas déranger coupe seulement le carillon de fin de bloc, pas l’ambiance.
+96 | Aucune alerte à la fin d’un bloc
+97 | Vérifiez que le mode ne pas déranger est désactivé. Windows peut aussi retenir les alertes des applications sans raccourci dans le menu Démarrer, ou pendant son propre mode Concentration. Le carillon sonne quand même.
+98 | Le rouvrir ne fait rien
+99 | Une seule copie tourne à la fois. Un second lancement ramène le widget existant à l’écran.
+100 | Focus widget · v1.0.0 · <1>Code source sur GitHub</1>
+101 | Direction visuelle inspirée d’un concept de concentration soft-UI de <1>@uxmurad</1>.
+102 | Copier
+103 | Copié
+104 | Sélectionnez et copiez

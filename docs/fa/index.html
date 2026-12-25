@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus widget — میزی آرام برای کار عمیق در ویندوز</title>
+  <meta name="description" content="ویجت تمرکز با ظاهری نرم برای دسکتاپ ویندوز: صفحهٔ تایمر، صدای محیطی تولیدشده، تنفس 4-7-8، حالت مزاحم نشوید و شمارش روزهای پیاپی در یک پنل کوچک.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="../favicon.png">
+  <link rel="canonical" href="https://danny19862025.github.io/focus-widget/fa/">
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://danny19862025.github.io/focus-widget/">
+  <link rel="alternate" hreflang="fa" href="https://danny19862025.github.io/focus-widget/fa/">
+  <link rel="alternate" hreflang="es" href="https://danny19862025.github.io/focus-widget/es/">
+  <link rel="alternate" hreflang="fr" href="https://danny19862025.github.io/focus-widget/fr/">
+  <link rel="alternate" hreflang="de" href="https://danny19862025.github.io/focus-widget/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danny19862025.github.io/focus-widget/pt/">
+  <link rel="alternate" hreflang="ar" href="https://danny19862025.github.io/focus-widget/ar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danny19862025.github.io/focus-widget/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://danny19862025.github.io/focus-widget/">
+  <!-- /hreflang -->
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../lang.css">
+  <script type="application/json" id="js-text">{
+ "Copy": "کپی",
+ "Copied": "کپی شد",
+ "Select & copy": "انتخاب و کپی"
+}</script>
+  <script src="../i18n.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="صفحهٔ اصلی Focus widget">
+      <img src="../favicon.png" alt="" width="22" height="22">
+      <span>Focus widget<small>برای ویندوز</small></span>
+    </a>
+    <nav aria-label="منوی اصلی">
+      <a href="#features">امکانات</a>
+      <a href="#install">نصب</a>
+      <a href="#help">راهنما</a>
+      <a href="https://github.com/danny19862025/focus-widget">GitHub</a>
+    </nav>
+    <!-- languages --><details class="lang" translate="no"><summary aria-label="Language: فارسی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"/></svg><span class="lang-name">فارسی</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../fa/" lang="fa" hreflang="fa" aria-current="true">فارسی</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details><!-- /languages -->
+    <a class="btn btn-line" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">دانلود</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <h1>میزی آرام<br>برای <em>کار عمیق.</em></h1>
+        <p class="lede">پنلی نرم و ساده روی دسکتاپ ویندوز شما. صفحهٔ تایمر، صدای باران یا نویز قهوه‌ای، راهنمای تنفس و روزهای پیاپی، همه یک‌جا؛ و هر وقت به صفحه نیاز داشتید، در سینی سیستم پنهان می‌شود.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> دانلود برای ویندوز
+          </a>
+          <a class="btn btn-line" href="#install">راهنمای نصب</a>
+        </div>
+        <p class="meta">v1.0.0 · ویندوز 10 / 11 · 64 بیتی · فایل zip، حدود 155 مگابایت</p>
+      </div>
+
+      <figure class="hero-visual reveal">
+        <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+          <circle class="orbit-ring" cx="300" cy="300" r="280"/>
+          <circle class="orbit-ring faint" cx="300" cy="300" r="220"/>
+          <circle class="orbit-arc" cx="300" cy="300" r="280" pathLength="100"/>
+          <circle class="orbit-dot" cx="300" cy="20" r="5"/>
+        </svg>
+        <img src="../widget-hero.png" width="404" height="794"
+             alt="ویجت تمرکز در میانهٔ یک نوبت: 24:58 مانده روی صفحهٔ تایمر، صدای باران، صدا روی 64٪، راهنمای تنفس در مرحلهٔ دم">
+        <figcaption>میانهٔ یک نوبت، همان‌طور که روی دسکتاپ دیده می‌شود.</figcaption>
+      </figure>
+    </section>
+
+    <ul class="specs reveal" aria-label="در یک نگاه">
+      <li><b>15 تا 60 دقیقه</b><span>نوبت‌های تمرکز</span></li>
+      <li><b>3 صدای محیطی</b><span>تولید زنده، بدون فایل</span></li>
+      <li><b>بدون حساب کاربری</b><span>کاملاً آفلاین</span></li>
+      <li><b>کد منبع</b><span>در GitHub</span></li>
+    </ul>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <h2>شش ابزار کوچک،<br>یک پنل.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="tag">صفحهٔ تایمر</p>
+          <h3>زمانی که می‌بینید</h3>
+          <p>با گذشت زمان، کمان و عقربه‌ای نارنجی دور صفحه می‌چرخد. روی صفحه کلیک کنید و 15، 25، 45 یا 60 دقیقه را انتخاب کنید؛ <b>+</b> وسط کار پنج دقیقهٔ دیگر اضافه می‌کند.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">صدای محیط</p>
+          <h3>باران، نویز قهوه‌ای، موج آرام</h3>
+          <p>صداها را خود برنامه زنده تولید می‌کند. دو لکهٔ نارنجی هماهنگ با صدا در هم می‌آمیزند و از هم جدا می‌شوند.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">لولهٔ صدا</p>
+          <h3>صدا را بریزید</h3>
+          <p>یک لولهٔ مایع بلندی صدای محیط را تنظیم می‌کند. آن را بکشید، رویش اسکرول کنید یا از کلیدهای جهت‌نما استفاده کنید.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">تنفس</p>
+          <h3>چهار دور 4-7-8</h3>
+          <p>چهار ثانیه دم، هفت ثانیه مکث، هشت ثانیه بازدم. گوی با هر مرحله بزرگ و آرام می‌شود.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">مزاحم نشوید</p>
+          <h3>زنگ را ساکت کنید</h3>
+          <p>یک کلید، زنگ و هشدار پایان نوبت ویجت را قطع می‌کند. تنظیمات اعلان خود ویندوز دست نمی‌خورد.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">روزهای پیاپی</p>
+          <h3>حلقه‌ای که پر می‌شود</h3>
+          <p>روزهای پشت‌سرهمی را می‌شمارد که دست‌کم یک نوبت را تمام کرده‌اید. حلقه تا رسیدن به چهار نوبت در روز پر می‌شود.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow" aria-labelledby="flow-title">
+      <div class="section-head reveal">
+        <h2 id="flow-title">یک نوبت چطور پیش می‌رود.</h2>
+        <p class="lede">شروعش کنید و فراموشش کنید. ویجت در سینی سیستم هم زمان را نگه می‌دارد.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="tag">شروع</span><p><b>start focus</b> را بزنید. دکمه نارنجی می‌شود و عقربه حرکت می‌کند.</p></li>
+        <li><span class="tag">پنهان کردن</span><p>ویجت را به سینی سیستم بفرستید. زمان‌سنجی دور از چشم هم دقیق می‌ماند.</p></li>
+        <li><span class="tag">زنگ</span><p>زنگ ملایم دو نُتی پایان را اعلام می‌کند. نوبت ثبت می‌شود و شمارش روزها جلو می‌رود.</p></li>
+        <li><span class="tag">استراحت</span><p>یک استراحت پنج‌دقیقه‌ای در صف است. وقتی تمام شد، نوبت بعدی آماده است.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="install">
+      <div class="section-head reveal">
+        <h2>نصب<br>در پنج دقیقه.</h2>
+        <p class="lede">برنامهٔ آماده را دانلود کنید یا خودتان از کد منبع بسازید. در هر دو حالت یک <code>FocusWidget.exe</code> مستقل دارید که به نصب چیز دیگری نیاز ندارد.</p>
+      </div>
+
+      <div class="install reveal">
+        <div class="tabs" role="tablist" aria-label="روش نصب">
+          <button role="tab" id="tab-download" aria-controls="panel-download" aria-selected="true">دانلود</button>
+          <button role="tab" id="tab-source" aria-controls="panel-source" aria-selected="false" tabindex="-1">ساخت از کد منبع</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-download" aria-labelledby="tab-download">
+          <ol class="guide">
+            <li>
+              <h3>دانلود فایل zip</h3>
+              <p>فایل <code>FocusWidget-1.0.0-win-x64.zip</code> (حدود 155 مگابایت) را از <a href="https://github.com/danny19862025/focus-widget/releases/latest">آخرین نسخه</a> بگیرید.</p>
+              <a class="btn btn-solid small" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">دانلود v1.0.0</a>
+            </li>
+            <li>
+              <h3>باز کردن در پوشهٔ برنامه‌ها</h3>
+              <p>PowerShell را در پوشهٔ دانلود باز کنید و این را اجرا کنید. نسخهٔ قبلی جایگزین می‌شود؛ تنظیمات و روزهای پیاپی جای دیگری ذخیره شده‌اند و باقی می‌مانند.</p>
+              <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget" -ErrorAction Ignore; Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget</code></pre>
+            </li>
+            <li>
+              <h3>افزودن میان‌بر به منوی Start</h3>
+              <p>تا بتوانید مثل هر برنامهٔ دیگری بازش کنید.</p>
+              <pre><code>$shell = New-Object -ComObject WScript.Shell; $lnk = $shell.CreateShortcut("$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"); $lnk.TargetPath = "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"; $lnk.Save()</code></pre>
+            </li>
+            <li>
+              <h3>اجرا</h3>
+              <p>در منوی Start دنبال <b>Focus Widget</b> بگردید یا این را اجرا کنید:</p>
+              <pre><code>&amp; "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"</code></pre>
+              <p class="note">برنامه امضای کد ندارد، پس شاید Windows SmartScreen پیام «Windows protected your PC» را نشان دهد. <b>More info</b> و سپس <b>Run anyway</b> را بزنید.</p>
+            </li>
+            <li>
+              <h3>باز شدن هنگام ورود به ویندوز (اختیاری)</h3>
+              <p>روی آیکون سینی سیستم، نقطه‌ای نارنجی روی کاشی سبز، راست‌کلیک کنید و <b>Start with Windows</b> را تیک بزنید.</p>
+            </li>
+          </ol>
+          <div class="checksum">
+            <p class="tag">بررسی فایل دانلودشده</p>
+            <pre><code>Get-FileHash FocusWidget-1.0.0-win-x64.zip</code></pre>
+            <p>مقدار SHA-256 باید این باشد: <code class="hash">313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</code></p>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-source" aria-labelledby="tab-source" hidden>
+          <ol class="guide">
+            <li>
+              <h3>نصب ابزارها</h3>
+              <p>به <a href="https://nodejs.org/">Node.js</a> نسخهٔ 20 یا جدیدتر و <a href="https://git-scm.com/download/win">Git</a> نیاز دارید.</p>
+            </li>
+            <li>
+              <h3>گرفتن کد</h3>
+              <pre><code>git clone https://github.com/danny19862025/focus-widget.git; cd focus-widget</code></pre>
+            </li>
+            <li>
+              <h3>نصب وابستگی‌ها و امتحان برنامه</h3>
+              <p>این دستور Electron را (حدود 100 مگابایت) دانلود و سپس ویجت را باز می‌کند.</p>
+              <pre><code>npm install; npm start</code></pre>
+            </li>
+            <li>
+              <h3>ساخت فایل exe</h3>
+              <p>پوشهٔ مستقل <code>dist\FocusWidget-win32-x64\</code> را می‌سازد.</p>
+              <pre><code>npm run package</code></pre>
+            </li>
+            <li>
+              <h3>نصب نسخهٔ خودتان</h3>
+              <pre><code>Copy-Item -Recurse -Force dist\FocusWidget-win32-x64 "$env:LOCALAPPDATA\Programs\FocusWidget"</code></pre>
+              <p>سپس میان‌بر منوی Start را طبق گام 3 در زبانهٔ دانلود اضافه کنید.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="aside-grid">
+        <div class="card reveal">
+          <p class="tag">به‌روزرسانی</p>
+          <p>از سینی سیستم خارج شوید و گام 2 را با فایل zip جدید تکرار کنید. تنظیمات و روزهای پیاپی حفظ می‌شوند.</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">حذف برنامه</p>
+          <p>تیک <b>Start with Windows</b> را بردارید، خارج شوید و برنامه و میان‌بر آن را پاک کنید:</p>
+          <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget"; Remove-Item "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"</code></pre>
+        </div>
+        <div class="card reveal">
+          <p class="tag">داده‌های شما</p>
+          <p>تنظیمات، روزهای پیاپی و جای پنجره فقط روی رایانهٔ شما در <code>%APPDATA%\focus-widget</code> ذخیره می‌شوند. ویجت هیچ درخواست شبکه‌ای نمی‌فرستد.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="section-head reveal">
+        <h2>رفع اشکال.</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>ویجت را نمی‌بینم</summary>
+          <p>شاید پنهان است یا روی نمایشگری است که دیگر وصل نیست. روی آیکون سینی سیستم کلیک کنید، یا راست‌کلیک کنید و <b>Reset position</b> را بزنید تا به بالا و راست صفحهٔ اصلی بیاید.</p>
+        </details>
+        <details>
+          <summary>آیکون سینی سیستم را پیدا نمی‌کنم</summary>
+          <p>روی پیکان <b>^</b> در انتهای راست نوار وظیفه کلیک کنید. آیکون را روی نوار وظیفه بکشید تا همیشه دیده شود.</p>
+        </details>
+        <details>
+          <summary>صدایی نمی‌آید</summary>
+          <p>مطمئن شوید لولهٔ صدا روی 0٪ نیست و دکمهٔ پخش زیر بخش صدای محیط را زده‌اید. حالت مزاحم نشوید فقط زنگ پایان نوبت را قطع می‌کند، نه صدای محیط را.</p>
+        </details>
+        <details>
+          <summary>در پایان نوبت اعلانی نمی‌آید</summary>
+          <p>مطمئن شوید حالت مزاحم نشوید خاموش است. ویندوز هم ممکن است هشدار برنامه‌های بدون میان‌بر منوی Start را نگه دارد، یا وقتی حالت Focus خودش روشن است. زنگ همچنان پخش می‌شود.</p>
+        </details>
+        <details>
+          <summary>باز کردن دوباره کاری نمی‌کند</summary>
+          <p>هر بار فقط یک نسخه اجرا می‌شود. اجرای دوباره همان ویجت باز را به صفحه برمی‌گرداند.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Focus widget · v1.0.0 · <a href="https://github.com/danny19862025/focus-widget">کد منبع در GitHub</a></p>
+    <p class="credit">طراحی بصری با الهام از یک ایدهٔ تمرکز با ظاهر نرم از <a href="https://www.instagram.com/uxmurad/">@uxmurad</a>.</p>
+  </footer>
+</body>
+</html>

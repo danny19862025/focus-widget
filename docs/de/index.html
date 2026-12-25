@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus widget — ein ruhiger Schreibtisch für konzentriertes Arbeiten unter Windows</title>
+  <meta name="description" content="Ein Fokus-Widget in weichem Design für den Windows-Desktop: Timer, erzeugte Klangkulisse, 4-7-8-Atmung, Nicht stören und Tagesserie in einem kleinen Fenster.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="../favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="canonical" href="https://danny19862025.github.io/focus-widget/de/">
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://danny19862025.github.io/focus-widget/">
+  <link rel="alternate" hreflang="fa" href="https://danny19862025.github.io/focus-widget/fa/">
+  <link rel="alternate" hreflang="es" href="https://danny19862025.github.io/focus-widget/es/">
+  <link rel="alternate" hreflang="fr" href="https://danny19862025.github.io/focus-widget/fr/">
+  <link rel="alternate" hreflang="de" href="https://danny19862025.github.io/focus-widget/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danny19862025.github.io/focus-widget/pt/">
+  <link rel="alternate" hreflang="ar" href="https://danny19862025.github.io/focus-widget/ar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danny19862025.github.io/focus-widget/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://danny19862025.github.io/focus-widget/">
+  <!-- /hreflang -->
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../lang.css">
+  <script type="application/json" id="js-text">{
+ "Copy": "Kopieren",
+ "Copied": "Kopiert",
+ "Select & copy": "Markieren und kopieren"
+}</script>
+  <script src="../i18n.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Startseite von Focus widget">
+      <img src="../favicon.png" alt="" width="22" height="22">
+      <span>Focus widget<small>für Windows</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#features">Funktionen</a>
+      <a href="#install">Installieren</a>
+      <a href="#help">Hilfe</a>
+      <a href="https://github.com/danny19862025/focus-widget">GitHub</a>
+    </nav>
+    <!-- languages --><details class="lang" translate="no"><summary aria-label="Language: Deutsch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"/></svg><span class="lang-name">Deutsch</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de" aria-current="true">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details><!-- /languages -->
+    <a class="btn btn-line" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">Herunterladen</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <h1>Ein ruhiger Platz<br>für <em>tiefe Arbeit.</em></h1>
+        <p class="lede">Ein schlichtes Fokus-Fenster auf deinem Windows-Desktop. Timer, Regen oder braunes Rauschen, Atemübung und deine Serie an einem Ort. Brauchst du den Bildschirm, verschwindet es im Infobereich.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Für Windows herunterladen
+          </a>
+          <a class="btn btn-line" href="#install">Installationsanleitung</a>
+        </div>
+        <p class="meta">v1.0.0 · Windows 10 / 11 · 64 Bit · zip, etwa 155 MB</p>
+      </div>
+
+      <figure class="hero-visual reveal">
+        <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+          <circle class="orbit-ring" cx="300" cy="300" r="280"/>
+          <circle class="orbit-ring faint" cx="300" cy="300" r="220"/>
+          <circle class="orbit-arc" cx="300" cy="300" r="280" pathLength="100"/>
+          <circle class="orbit-dot" cx="300" cy="20" r="5"/>
+        </svg>
+        <img src="../widget-hero.png" width="404" height="794"
+             alt="Das Widget mitten in einem Block: noch 24:58 auf dem Timer, Regen, Lautstärke 64 %, Atemführung beim Einatmen">
+        <figcaption>Mitten im Block, so wie es auf dem Desktop liegt.</figcaption>
+      </figure>
+    </section>
+
+    <ul class="specs reveal" aria-label="Auf einen Blick">
+      <li><b>15 – 60 Min.</b><span>Fokusblöcke</span></li>
+      <li><b>3 Klangwelten</b><span>Erzeugt, ohne Dateien</span></li>
+      <li><b>Kein Konto</b><span>Komplett offline</span></li>
+      <li><b>Quellcode</b><span>Auf GitHub</span></li>
+    </ul>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <h2>Sechs kleine Instrumente,<br>eine Oberfläche.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="tag">Timer</p>
+          <h3>Zeit, die man sieht</h3>
+          <p>Ein orangefarbener Bogen mit Zeiger wandert mit dem Block. Klick auf das Zifferblatt und wähle 15, 25, 45 oder 60 Minuten; <b>+</b> verlängert unterwegs um fünf.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Klangkulisse</p>
+          <h3>Regen, braunes Rauschen, Ebbe</h3>
+          <p>Die App erzeugt die Klänge live. Zwei orangefarbene Tropfen verschmelzen und trennen sich im Takt des Klangs.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Lautstärkerohr</p>
+          <h3>Pegel einschenken</h3>
+          <p>Ein Rohr mit Flüssigkeit regelt die Lautstärke. Ziehen, mit dem Mausrad scrollen oder die Pfeiltasten benutzen.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Atmen</p>
+          <h3>Vier Runden 4-7-8</h3>
+          <p>Vier einatmen, sieben halten, acht ausatmen. Die Kugel wächst und beruhigt sich mit jedem Schritt.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Nicht stören</p>
+          <h3>Den Gong stummschalten</h3>
+          <p>Ein Schalter stellt Gong und Hinweis am Blockende stumm. Die Benachrichtigungseinstellungen von Windows bleiben, wie sie sind.</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Tagesserie</p>
+          <h3>Ein Ring, der sich füllt</h3>
+          <p>Zählt die Tage in Folge mit mindestens einem abgeschlossenen Block. Der Ring füllt sich bis zu vier Blöcken am Tag.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow" aria-labelledby="flow-title">
+      <div class="section-head reveal">
+        <h2 id="flow-title">So läuft ein Block ab.</h2>
+        <p class="lede">Starten und vergessen. Das Widget misst die Zeit auch im Infobereich weiter.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="tag">Start</span><p>Klick auf <b>start focus</b>. Die Schaltfläche wird orange und der Zeiger läuft los.</p></li>
+        <li><span class="tag">Ausblenden</span><p>Schick das Widget in den Infobereich. Die Zeit bleibt auch dann genau.</p></li>
+        <li><span class="tag">Gong</span><p>Ein sanfter Zweiklang markiert das Ende. Der Block wird gespeichert und deine Serie wächst.</p></li>
+        <li><span class="tag">Pause</span><p>Eine Pause von fünf Minuten steht bereit. Danach wartet schon der nächste Block.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="install">
+      <div class="section-head reveal">
+        <h2>Installiert<br>in fünf Minuten.</h2>
+        <p class="lede">Lade die fertige App herunter oder baue sie selbst aus dem Quellcode. In beiden Fällen bekommst du eine eigenständige <code>FocusWidget.exe</code>, die nichts weiter braucht.</p>
+      </div>
+
+      <div class="install reveal">
+        <div class="tabs" role="tablist" aria-label="Installationsweg">
+          <button role="tab" id="tab-download" aria-controls="panel-download" aria-selected="true">Herunterladen</button>
+          <button role="tab" id="tab-source" aria-controls="panel-source" aria-selected="false" tabindex="-1">Aus Quellcode bauen</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-download" aria-labelledby="tab-download">
+          <ol class="guide">
+            <li>
+              <h3>Zip herunterladen</h3>
+              <p>Hol dir <code>FocusWidget-1.0.0-win-x64.zip</code> (etwa 155 MB) aus der <a href="https://github.com/danny19862025/focus-widget/releases/latest">neuesten Version</a>.</p>
+              <a class="btn btn-solid small" href="https://github.com/danny19862025/focus-widget/releases/latest/download/FocusWidget-1.0.0-win-x64.zip">v1.0.0 herunterladen</a>
+            </li>
+            <li>
+              <h3>In den Programmordner entpacken</h3>
+              <p>Öffne PowerShell im Download-Ordner und führe das hier aus. Eine frühere Kopie wird ersetzt; Einstellungen und Serie liegen woanders und bleiben erhalten.</p>
+              <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget" -ErrorAction Ignore; Expand-Archive FocusWidget-1.0.0-win-x64.zip "$env:LOCALAPPDATA\Programs" -Force; Rename-Item "$env:LOCALAPPDATA\Programs\FocusWidget-win32-x64" FocusWidget</code></pre>
+            </li>
+            <li>
+              <h3>Verknüpfung im Startmenü anlegen</h3>
+              <p>Damit du es wie jede andere App startest.</p>
+              <pre><code>$shell = New-Object -ComObject WScript.Shell; $lnk = $shell.CreateShortcut("$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"); $lnk.TargetPath = "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"; $lnk.Save()</code></pre>
+            </li>
+            <li>
+              <h3>Starten</h3>
+              <p>Such im Startmenü nach <b>Focus Widget</b> oder führe aus:</p>
+              <pre><code>&amp; "$env:LOCALAPPDATA\Programs\FocusWidget\FocusWidget.exe"</code></pre>
+              <p class="note">Die App ist nicht signiert, daher meldet Windows SmartScreen vielleicht, der Computer wurde „durch Windows geschützt“. Wähle <b>Weitere Informationen</b> und dann <b>Trotzdem ausführen</b>.</p>
+            </li>
+            <li>
+              <h3>Bei der Anmeldung öffnen (optional)</h3>
+              <p>Rechtsklick auf das Symbol im Infobereich, ein orangefarbener Punkt auf salbeigrünem Grund, und <b>Start with Windows</b> ankreuzen.</p>
+            </li>
+          </ol>
+          <div class="checksum">
+            <p class="tag">Download prüfen</p>
+            <pre><code>Get-FileHash FocusWidget-1.0.0-win-x64.zip</code></pre>
+            <p>Der SHA-256-Wert muss lauten: <code class="hash">313A592835E3D03BAB77C4FA203FD8CA514BE6707040E21474CF19C68CEB9DCF</code></p>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-source" aria-labelledby="tab-source" hidden>
+          <ol class="guide">
+            <li>
+              <h3>Werkzeuge installieren</h3>
+              <p>Du brauchst <a href="https://nodejs.org/">Node.js</a> 20 oder neuer und <a href="https://git-scm.com/download/win">Git</a>.</p>
+            </li>
+            <li>
+              <h3>Code holen</h3>
+              <pre><code>git clone https://github.com/danny19862025/focus-widget.git; cd focus-widget</code></pre>
+            </li>
+            <li>
+              <h3>Abhängigkeiten installieren und ausprobieren</h3>
+              <p>Das lädt Electron herunter, etwa 100 MB, und öffnet dann das Widget.</p>
+              <pre><code>npm install; npm start</code></pre>
+            </li>
+            <li>
+              <h3>Die exe bauen</h3>
+              <p>Erzeugt <code>dist\FocusWidget-win32-x64\</code>, einen eigenständigen Ordner.</p>
+              <pre><code>npm run package</code></pre>
+            </li>
+            <li>
+              <h3>Eigenen Build installieren</h3>
+              <pre><code>Copy-Item -Recurse -Force dist\FocusWidget-win32-x64 "$env:LOCALAPPDATA\Programs\FocusWidget"</code></pre>
+              <p>Leg danach die Startmenü-Verknüpfung an, Schritt 3 im Reiter Herunterladen.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="aside-grid">
+        <div class="card reveal">
+          <p class="tag">Aktualisieren</p>
+          <p>Über den Infobereich beenden und Schritt 2 mit dem neuen Zip wiederholen. Einstellungen und Serie bleiben erhalten.</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Deinstallieren</p>
+          <p>Häkchen bei <b>Start with Windows</b> entfernen, beenden, dann App und Verknüpfung löschen:</p>
+          <pre><code>Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Programs\FocusWidget"; Remove-Item "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Focus Widget.lnk"</code></pre>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Deine Daten</p>
+          <p>Einstellungen, Serie und Fensterposition liegen nur auf deinem PC, in <code>%APPDATA%\focus-widget</code>. Das Widget stellt keine Netzwerkanfragen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="section-head reveal">
+        <h2>Problemlösung.</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Ich sehe das Widget nicht</summary>
+          <p>Vielleicht ist es ausgeblendet oder liegt auf einem nicht mehr angeschlossenen Monitor. Klick auf das Symbol im Infobereich oder wähle per Rechtsklick <b>Reset position</b>, um es oben rechts auf den Hauptbildschirm zu holen.</p>
+        </details>
+        <details>
+          <summary>Ich finde das Symbol nicht</summary>
+          <p>Klick auf den Pfeil <b>^</b> rechts in der Taskleiste. Zieh das Symbol auf die Taskleiste, damit es sichtbar bleibt.</p>
+        </details>
+        <details>
+          <summary>Es ist nichts zu hören</summary>
+          <p>Prüfe, ob das Lautstärkerohr nicht auf 0 % steht und du unter der Klanganzeige auf Wiedergabe gedrückt hast. Nicht stören schaltet nur den Gong am Blockende stumm, nicht die Klangkulisse.</p>
+        </details>
+        <details>
+          <summary>Kein Hinweis am Ende eines Blocks</summary>
+          <p>Prüfe, ob Nicht stören aus ist. Auch Windows kann Hinweise zurückhalten, etwa von Apps ohne Startmenü-Verknüpfung oder während der eigene Fokusmodus läuft. Der Gong ertönt trotzdem.</p>
+        </details>
+        <details>
+          <summary>Erneutes Öffnen bewirkt nichts</summary>
+          <p>Es läuft immer nur eine Kopie. Ein zweiter Start holt das vorhandene Widget wieder hervor.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Focus widget · v1.0.0 · <a href="https://github.com/danny19862025/focus-widget">Quellcode auf GitHub</a></p>
+    <p class="credit">Gestaltung inspiriert von einem Soft-UI-Fokuskonzept von <a href="https://www.instagram.com/uxmurad/">@uxmurad</a>.</p>
+  </footer>
+</body>
+</html>

@@ -43,17 +43,17 @@ function bindCopyButtons() {
     const button = document.createElement('button');
     button.className = 'copy';
     button.type = 'button';
-    button.textContent = 'Copy';
+    button.textContent = tr('Copy');
     button.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(pre.querySelector('code').textContent);
-        button.textContent = 'Copied';
+        button.textContent = tr('Copied');
         button.classList.add('done');
       } catch (err) {
-        button.textContent = 'Select & copy';
+        button.textContent = tr('Select & copy');
         console.warn('Clipboard write failed:', err.message);
       }
-      setTimeout(() => { button.textContent = 'Copy'; button.classList.remove('done'); }, 1800);
+      setTimeout(() => { button.textContent = tr('Copy'); button.classList.remove('done'); }, 1800);
     });
     pre.append(button);
   });

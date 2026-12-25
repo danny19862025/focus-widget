@@ -1,0 +1,10 @@
+{
+  "url": "https://danny19862025.github.io/focus-widget/",
+  "root": "docs",
+  "pages": [
+    "index.html"
+  ],
+  "scripts": [
+    "site.js"
+  ]
+}
